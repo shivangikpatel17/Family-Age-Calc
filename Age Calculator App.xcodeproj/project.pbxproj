@@ -7,13 +7,36 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		8ECDD5911D89391D0019FC24 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8ECDD5901D89391D0019FC24 /* AppDelegate.swift */; };
+		8E0853791F0E08B000229540 /* Profileinfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E0853781F0E08B000229540 /* Profileinfo.swift */; };
+		8E094FA51E5C40D600E4291F /* LogViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E094FA41E5C40D600E4291F /* LogViewController.swift */; };
+		8E094FA91E5C495200E4291F /* LogTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E094FA81E5C495200E4291F /* LogTableViewCell.swift */; };
+		8E0F297A1DB1CD8400515D7F /* Time Period ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E0F29791DB1CD8400515D7F /* Time Period ViewController.swift */; };
+		8E0FD9D41E55749800ED04CA /* DatabaseHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E0FD9D31E55749800ED04CA /* DatabaseHelper.swift */; };
+		8E11AF611E57EB73004242DD /* CandidateViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E11AF601E57EB73004242DD /* CandidateViewController.swift */; };
+		8E11AF631E57F067004242DD /* ProListTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E11AF621E57F067004242DD /* ProListTableViewCell.swift */; };
+		8E11AF671E57FF88004242DD /* ProfileViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E11AF661E57FF88004242DD /* ProfileViewController.swift */; };
+		8E11AF6A1E580DD5004242DD /* libsqlite3.0.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 8E11AF691E580DD5004242DD /* libsqlite3.0.tbd */; };
+		8E1DC7B11E6534CC0089665A /* PersonDetails.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E1DC7B01E6534CC0089665A /* PersonDetails.swift */; };
+		8E2466C51E56E65C00B3502B /* Utility.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E2466C41E56E65C00B3502B /* Utility.swift */; };
+		8E2466CB1E56E83000B3502B /* profileTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E2466CA1E56E83000B3502B /* profileTableViewController.swift */; };
+		8E6ADC601E6A676600510489 /* MST_Log.db in Resources */ = {isa = PBXBuildFile; fileRef = 8E6ADC5E1E6A676600510489 /* MST_Log.db */; };
+		8E6ADC631E6A677C00510489 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E6ADC621E6A677C00510489 /* AppDelegate.swift */; };
+		8E83A3CA1F71069500329338 /* DeveloperViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E83A3C91F71069500329338 /* DeveloperViewController.swift */; };
+		8E8F4BE11E7CF9F700275605 /* FMDatabase.m in Sources */ = {isa = PBXBuildFile; fileRef = 8E8F4BD71E7CF9F700275605 /* FMDatabase.m */; };
+		8E8F4BE21E7CF9F700275605 /* FMDatabaseAdditions.m in Sources */ = {isa = PBXBuildFile; fileRef = 8E8F4BD91E7CF9F700275605 /* FMDatabaseAdditions.m */; };
+		8E8F4BE31E7CF9F700275605 /* FMDatabasePool.m in Sources */ = {isa = PBXBuildFile; fileRef = 8E8F4BDB1E7CF9F700275605 /* FMDatabasePool.m */; };
+		8E8F4BE41E7CF9F700275605 /* FMDatabaseQueue.m in Sources */ = {isa = PBXBuildFile; fileRef = 8E8F4BDD1E7CF9F700275605 /* FMDatabaseQueue.m */; };
+		8E8F4BE51E7CF9F700275605 /* FMResultSet.m in Sources */ = {isa = PBXBuildFile; fileRef = 8E8F4BE01E7CF9F700275605 /* FMResultSet.m */; };
+		8EB4C4EE1F29AEF8006F0393 /* LogResultTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EB4C4ED1F29AEF8006F0393 /* LogResultTableViewController.swift */; };
+		8EB842AF1F737BAC002B8DAA /* fontawesome.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8EB842AE1F737BAC002B8DAA /* fontawesome.ttf */; };
+		8EC27C0E1F4FF4F600D7FA36 /* PersonViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EC27C0D1F4FF4F600D7FA36 /* PersonViewController.swift */; };
 		8ECDD5931D89391D0019FC24 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8ECDD5921D89391D0019FC24 /* ViewController.swift */; };
 		8ECDD5961D89391D0019FC24 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 8ECDD5941D89391D0019FC24 /* Main.storyboard */; };
 		8ECDD5981D89391D0019FC24 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8ECDD5971D89391D0019FC24 /* Assets.xcassets */; };
 		8ECDD59B1D89391D0019FC24 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 8ECDD5991D89391D0019FC24 /* LaunchScreen.storyboard */; };
 		8ECDD5A61D89391D0019FC24 /* Age_Calculator_AppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8ECDD5A51D89391D0019FC24 /* Age_Calculator_AppTests.swift */; };
 		8ECDD5B11D89391D0019FC24 /* Age_Calculator_AppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8ECDD5B01D89391D0019FC24 /* Age_Calculator_AppUITests.swift */; };
+		8EFCD2F21F6B79B3005CF3C5 /* Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EFCD2F11F6B79B3005CF3C5 /* Extension.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -34,8 +57,37 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		8E0853781F0E08B000229540 /* Profileinfo.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Profileinfo.swift; sourceTree = "<group>"; };
+		8E094FA41E5C40D600E4291F /* LogViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = LogViewController.swift; path = ../LogViewController.swift; sourceTree = "<group>"; };
+		8E094FA81E5C495200E4291F /* LogTableViewCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LogTableViewCell.swift; sourceTree = "<group>"; };
+		8E0F29791DB1CD8400515D7F /* Time Period ViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = "Time Period ViewController.swift"; path = "../Time Period ViewController.swift"; sourceTree = "<group>"; };
+		8E0FD9D31E55749800ED04CA /* DatabaseHelper.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DatabaseHelper.swift; sourceTree = "<group>"; };
+		8E11AF601E57EB73004242DD /* CandidateViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CandidateViewController.swift; sourceTree = "<group>"; };
+		8E11AF621E57F067004242DD /* ProListTableViewCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProListTableViewCell.swift; sourceTree = "<group>"; };
+		8E11AF661E57FF88004242DD /* ProfileViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProfileViewController.swift; sourceTree = "<group>"; };
+		8E11AF691E580DD5004242DD /* libsqlite3.0.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libsqlite3.0.tbd; path = usr/lib/libsqlite3.0.tbd; sourceTree = SDKROOT; };
+		8E11AF7D1E5811D9004242DD /* Age Calculator App-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Age Calculator App-Bridging-Header.h"; sourceTree = "<group>"; };
+		8E1DC7B01E6534CC0089665A /* PersonDetails.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PersonDetails.swift; sourceTree = "<group>"; };
+		8E2466C41E56E65C00B3502B /* Utility.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Utility.swift; sourceTree = "<group>"; };
+		8E2466CA1E56E83000B3502B /* profileTableViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = profileTableViewController.swift; path = ../profileTableViewController.swift; sourceTree = "<group>"; };
+		8E6ADC5E1E6A676600510489 /* MST_Log.db */ = {isa = PBXFileReference; lastKnownFileType = file; path = MST_Log.db; sourceTree = "<group>"; };
+		8E6ADC621E6A677C00510489 /* AppDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		8E83A3C91F71069500329338 /* DeveloperViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DeveloperViewController.swift; sourceTree = "<group>"; };
+		8E8F4BD61E7CF9F700275605 /* FMDatabase.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = FMDatabase.h; sourceTree = "<group>"; };
+		8E8F4BD71E7CF9F700275605 /* FMDatabase.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = FMDatabase.m; sourceTree = "<group>"; };
+		8E8F4BD81E7CF9F700275605 /* FMDatabaseAdditions.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = FMDatabaseAdditions.h; sourceTree = "<group>"; };
+		8E8F4BD91E7CF9F700275605 /* FMDatabaseAdditions.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = FMDatabaseAdditions.m; sourceTree = "<group>"; };
+		8E8F4BDA1E7CF9F700275605 /* FMDatabasePool.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = FMDatabasePool.h; sourceTree = "<group>"; };
+		8E8F4BDB1E7CF9F700275605 /* FMDatabasePool.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = FMDatabasePool.m; sourceTree = "<group>"; };
+		8E8F4BDC1E7CF9F700275605 /* FMDatabaseQueue.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = FMDatabaseQueue.h; sourceTree = "<group>"; };
+		8E8F4BDD1E7CF9F700275605 /* FMDatabaseQueue.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = FMDatabaseQueue.m; sourceTree = "<group>"; };
+		8E8F4BDE1E7CF9F700275605 /* FMDB.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = FMDB.h; sourceTree = "<group>"; };
+		8E8F4BDF1E7CF9F700275605 /* FMResultSet.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = FMResultSet.h; sourceTree = "<group>"; };
+		8E8F4BE01E7CF9F700275605 /* FMResultSet.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = FMResultSet.m; sourceTree = "<group>"; };
+		8EB4C4ED1F29AEF8006F0393 /* LogResultTableViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LogResultTableViewController.swift; sourceTree = "<group>"; };
+		8EB842AE1F737BAC002B8DAA /* fontawesome.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = fontawesome.ttf; sourceTree = "<group>"; };
+		8EC27C0D1F4FF4F600D7FA36 /* PersonViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PersonViewController.swift; sourceTree = "<group>"; };
 		8ECDD58D1D89391D0019FC24 /* Age Calculator App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Age Calculator App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		8ECDD5901D89391D0019FC24 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		8ECDD5921D89391D0019FC24 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		8ECDD5951D89391D0019FC24 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		8ECDD5971D89391D0019FC24 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -47,6 +99,7 @@
 		8ECDD5AC1D89391D0019FC24 /* Age Calculator AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Age Calculator AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		8ECDD5B01D89391D0019FC24 /* Age_Calculator_AppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Age_Calculator_AppUITests.swift; sourceTree = "<group>"; };
 		8ECDD5B21D89391D0019FC24 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		8EFCD2F11F6B79B3005CF3C5 /* Extension.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Extension.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -54,6 +107,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8E11AF6A1E580DD5004242DD /* libsqlite3.0.tbd in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -74,13 +128,83 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		8E11AF681E580DD4004242DD /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				8E11AF691E580DD5004242DD /* libsqlite3.0.tbd */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		8E11AF7C1E581190004242DD /* Resource */ = {
+			isa = PBXGroup;
+			children = (
+				8E8F4BD61E7CF9F700275605 /* FMDatabase.h */,
+				8E8F4BD71E7CF9F700275605 /* FMDatabase.m */,
+				8E8F4BD81E7CF9F700275605 /* FMDatabaseAdditions.h */,
+				8E8F4BD91E7CF9F700275605 /* FMDatabaseAdditions.m */,
+				8E8F4BDA1E7CF9F700275605 /* FMDatabasePool.h */,
+				8E8F4BDB1E7CF9F700275605 /* FMDatabasePool.m */,
+				8E8F4BDC1E7CF9F700275605 /* FMDatabaseQueue.h */,
+				8E8F4BDD1E7CF9F700275605 /* FMDatabaseQueue.m */,
+				8E8F4BDE1E7CF9F700275605 /* FMDB.h */,
+				8E8F4BDF1E7CF9F700275605 /* FMResultSet.h */,
+				8E8F4BE01E7CF9F700275605 /* FMResultSet.m */,
+				8E11AF7D1E5811D9004242DD /* Age Calculator App-Bridging-Header.h */,
+			);
+			name = Resource;
+			path = "Age Calculator App";
+			sourceTree = "<group>";
+		};
+		8E5BD7E01EF8EA99007D9942 /* Cell */ = {
+			isa = PBXGroup;
+			children = (
+				8E11AF621E57F067004242DD /* ProListTableViewCell.swift */,
+				8E094FA81E5C495200E4291F /* LogTableViewCell.swift */,
+			);
+			name = Cell;
+			sourceTree = "<group>";
+		};
+		8E5BD7E11EF8EC23007D9942 /* Declaration */ = {
+			isa = PBXGroup;
+			children = (
+				8E0853781F0E08B000229540 /* Profileinfo.swift */,
+				8E1DC7B01E6534CC0089665A /* PersonDetails.swift */,
+			);
+			name = Declaration;
+			sourceTree = "<group>";
+		};
+		8E5BD7E21EF8ECAB007D9942 /* TableViewController */ = {
+			isa = PBXGroup;
+			children = (
+				8E2466CA1E56E83000B3502B /* profileTableViewController.swift */,
+				8EB4C4ED1F29AEF8006F0393 /* LogResultTableViewController.swift */,
+			);
+			name = TableViewController;
+			sourceTree = "<group>";
+		};
+		8E5BD7E31EF8ECD9007D9942 /* View Controller */ = {
+			isa = PBXGroup;
+			children = (
+				8ECDD5921D89391D0019FC24 /* ViewController.swift */,
+				8E0F29791DB1CD8400515D7F /* Time Period ViewController.swift */,
+				8E11AF661E57FF88004242DD /* ProfileViewController.swift */,
+				8E11AF601E57EB73004242DD /* CandidateViewController.swift */,
+				8E094FA41E5C40D600E4291F /* LogViewController.swift */,
+				8EC27C0D1F4FF4F600D7FA36 /* PersonViewController.swift */,
+			);
+			name = "View Controller";
+			sourceTree = "<group>";
+		};
 		8ECDD5841D89391D0019FC24 = {
 			isa = PBXGroup;
 			children = (
+				8E11AF7C1E581190004242DD /* Resource */,
 				8ECDD58F1D89391D0019FC24 /* Age Calculator App */,
 				8ECDD5A41D89391D0019FC24 /* Age Calculator AppTests */,
 				8ECDD5AF1D89391D0019FC24 /* Age Calculator AppUITests */,
 				8ECDD58E1D89391D0019FC24 /* Products */,
+				8E11AF681E580DD4004242DD /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -97,12 +221,21 @@
 		8ECDD58F1D89391D0019FC24 /* Age Calculator App */ = {
 			isa = PBXGroup;
 			children = (
-				8ECDD5901D89391D0019FC24 /* AppDelegate.swift */,
-				8ECDD5921D89391D0019FC24 /* ViewController.swift */,
+				8E5BD7E11EF8EC23007D9942 /* Declaration */,
+				8E5BD7E01EF8EA99007D9942 /* Cell */,
+				8E5BD7E31EF8ECD9007D9942 /* View Controller */,
+				8E5BD7E21EF8ECAB007D9942 /* TableViewController */,
+				8E6ADC621E6A677C00510489 /* AppDelegate.swift */,
+				8E83A3C91F71069500329338 /* DeveloperViewController.swift */,
+				8E6ADC5E1E6A676600510489 /* MST_Log.db */,
+				8E0FD9D31E55749800ED04CA /* DatabaseHelper.swift */,
 				8ECDD5941D89391D0019FC24 /* Main.storyboard */,
+				8EB842AE1F737BAC002B8DAA /* fontawesome.ttf */,
+				8EFCD2F11F6B79B3005CF3C5 /* Extension.swift */,
 				8ECDD5971D89391D0019FC24 /* Assets.xcassets */,
 				8ECDD5991D89391D0019FC24 /* LaunchScreen.storyboard */,
 				8ECDD59C1D89391D0019FC24 /* Info.plist */,
+				8E2466C41E56E65C00B3502B /* Utility.swift */,
 			);
 			path = "Age Calculator App";
 			sourceTree = "<group>";
@@ -187,19 +320,24 @@
 		8ECDD5851D89391D0019FC24 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
+				LastSwiftMigration = 0730;
 				LastSwiftUpdateCheck = 0730;
 				LastUpgradeCheck = 0730;
 				ORGANIZATIONNAME = diet;
 				TargetAttributes = {
 					8ECDD58C1D89391D0019FC24 = {
 						CreatedOnToolsVersion = 7.3;
+						DevelopmentTeam = E4E9PC4NU8;
+						LastSwiftMigration = 0820;
 					};
 					8ECDD5A01D89391D0019FC24 = {
 						CreatedOnToolsVersion = 7.3;
+						LastSwiftMigration = 0800;
 						TestTargetID = 8ECDD58C1D89391D0019FC24;
 					};
 					8ECDD5AB1D89391D0019FC24 = {
 						CreatedOnToolsVersion = 7.3;
+						LastSwiftMigration = 0800;
 						TestTargetID = 8ECDD58C1D89391D0019FC24;
 					};
 				};
@@ -232,6 +370,8 @@
 				8ECDD59B1D89391D0019FC24 /* LaunchScreen.storyboard in Resources */,
 				8ECDD5981D89391D0019FC24 /* Assets.xcassets in Resources */,
 				8ECDD5961D89391D0019FC24 /* Main.storyboard in Resources */,
+				8E6ADC601E6A676600510489 /* MST_Log.db in Resources */,
+				8EB842AF1F737BAC002B8DAA /* fontawesome.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -256,8 +396,28 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8E094FA91E5C495200E4291F /* LogTableViewCell.swift in Sources */,
+				8E0F297A1DB1CD8400515D7F /* Time Period ViewController.swift in Sources */,
 				8ECDD5931D89391D0019FC24 /* ViewController.swift in Sources */,
-				8ECDD5911D89391D0019FC24 /* AppDelegate.swift in Sources */,
+				8E0853791F0E08B000229540 /* Profileinfo.swift in Sources */,
+				8E094FA51E5C40D600E4291F /* LogViewController.swift in Sources */,
+				8E8F4BE21E7CF9F700275605 /* FMDatabaseAdditions.m in Sources */,
+				8EC27C0E1F4FF4F600D7FA36 /* PersonViewController.swift in Sources */,
+				8E0FD9D41E55749800ED04CA /* DatabaseHelper.swift in Sources */,
+				8E6ADC631E6A677C00510489 /* AppDelegate.swift in Sources */,
+				8EFCD2F21F6B79B3005CF3C5 /* Extension.swift in Sources */,
+				8E2466C51E56E65C00B3502B /* Utility.swift in Sources */,
+				8E8F4BE41E7CF9F700275605 /* FMDatabaseQueue.m in Sources */,
+				8E11AF611E57EB73004242DD /* CandidateViewController.swift in Sources */,
+				8E83A3CA1F71069500329338 /* DeveloperViewController.swift in Sources */,
+				8E11AF631E57F067004242DD /* ProListTableViewCell.swift in Sources */,
+				8E8F4BE51E7CF9F700275605 /* FMResultSet.m in Sources */,
+				8E8F4BE31E7CF9F700275605 /* FMDatabasePool.m in Sources */,
+				8E2466CB1E56E83000B3502B /* profileTableViewController.swift in Sources */,
+				8E11AF671E57FF88004242DD /* ProfileViewController.swift in Sources */,
+				8E1DC7B11E6534CC0089665A /* PersonDetails.swift in Sources */,
+				8EB4C4EE1F29AEF8006F0393 /* LogResultTableViewController.swift in Sources */,
+				8E8F4BE11E7CF9F700275605 /* FMDatabase.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -399,10 +559,17 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = LaunchImage;
+				CLANG_ENABLE_MODULES = YES;
+				DEVELOPMENT_TEAM = E4E9PC4NU8;
 				INFOPLIST_FILE = "Age Calculator App/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.2;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = "com.diet.Age-Calculator-App";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OBJC_BRIDGING_HEADER = "Age Calculator App/Age Calculator App-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 3.0;
 			};
 			name = Debug;
 		};
@@ -410,10 +577,16 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = LaunchImage;
+				CLANG_ENABLE_MODULES = YES;
+				DEVELOPMENT_TEAM = E4E9PC4NU8;
 				INFOPLIST_FILE = "Age Calculator App/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.2;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = "com.diet.Age-Calculator-App";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OBJC_BRIDGING_HEADER = "Age Calculator App/Age Calculator App-Bridging-Header.h";
+				SWIFT_VERSION = 3.0;
 			};
 			name = Release;
 		};
@@ -425,6 +598,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = "com.diet.Age-Calculator-AppTests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 3.0;
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Age Calculator App.app/Age Calculator App";
 			};
 			name = Debug;
@@ -437,6 +611,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = "com.diet.Age-Calculator-AppTests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 3.0;
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Age Calculator App.app/Age Calculator App";
 			};
 			name = Release;
@@ -448,6 +623,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = "com.diet.Age-Calculator-AppUITests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 3.0;
 				TEST_TARGET_NAME = "Age Calculator App";
 			};
 			name = Debug;
@@ -459,6 +635,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = "com.diet.Age-Calculator-AppUITests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 3.0;
 				TEST_TARGET_NAME = "Age Calculator App";
 			};
 			name = Release;
@@ -482,6 +659,7 @@
 				8ECDD5B71D89391D0019FC24 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
 		};
 		8ECDD5B81D89391D0019FC24 /* Build configuration list for PBXNativeTarget "Age Calculator AppTests" */ = {
 			isa = XCConfigurationList;
@@ -490,6 +668,7 @@
 				8ECDD5BA1D89391D0019FC24 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
 		};
 		8ECDD5BB1D89391D0019FC24 /* Build configuration list for PBXNativeTarget "Age Calculator AppUITests" */ = {
 			isa = XCConfigurationList;
@@ -498,6 +677,7 @@
 				8ECDD5BD1D89391D0019FC24 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
